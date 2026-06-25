@@ -1,0 +1,647 @@
+Instruction Tuning – Practical Exercises
+Exercise 1: Customer Reminder Email
+Objective: Learn to give clear, single-goal instructions
+Task: Generate a reminder email
+Instruction:
+Writeapoliteandprofessionalemailremindingacustomerthattheirsoftwarelicense expiresin
+7days.Includerenewal stepsandsupport contactdetails.
+Expected Output:
+• Formaltone
+• Clearexpirymention
+• Renewal instructions
+• Support contactincluded
+
+Answer:
+Dear Customer,
+
+We hope you are doing well.
+
+This is a friendly reminder that your software license will expire in **7 days**, on **[Expiry Date]**. To ensure uninterrupted access to all features and services, we recommend renewing your license before the expiration date.
+
+**How to Renew Your License:**
+
+1. Log in to your account.
+2. Navigate to the **License Management** section.
+3. Select **Renew License**.
+4. Choose your preferred renewal plan and complete the payment process.
+
+If you need any assistance with the renewal process or have questions about your license, please contact our support team:
+
+**Email:** [support@company.com](mailto:support@company.com)
+**Phone:** +1 (555) 123-4567
+
+Thank you for choosing our software. We appreciate your continued trust and support.
+
+Kind regards,
+
+Customer Success Team
+[Company Name]
+
+
+Exercise 2: Internal Announcement
+Objective: Practice multi-step instruction clarity
+Task: Create an internal email
+Instruction:
+Writea120-wordinternalemailannouncingamandatorycybersecuritytraining.Include date,
+duration,learningoutcome,andapositiveclosingline.
+
+Expected Output:
+• Alldetailsincluded
+• Clear structure
+• Confidenttone
+
+Answer:
+Dear Team,
+
+To strengthen our organization's security practices, all employees are required to attend a mandatory Cybersecurity Training session on **15 July 2026**. The training will last **2 hours**, from **10:00 AM to 12:00 PM**.
+
+During this session, participants will learn how to identify phishing attempts, protect sensitive company data, follow password security best practices, and respond effectively to potential cyber threats. These skills are essential for maintaining a secure work environment and safeguarding our business operations.
+
+Attendance is compulsory for all staff members. Please ensure you are available during the scheduled time.
+
+Thank you for your cooperation and commitment to keeping our workplace secure. Together, we can build a stronger cybersecurity culture.
+
+Best regards,
+Human Resources Team
+
+
+Exercise 3: Product Description
+Objective: Control content length and focus
+Task: Generate product copy
+Instruction:
+Writea3-paragraphdescriptionforatime-trackingSaaStoolforstartups.Keepitsimple and
+benefit-focused.
+Expected Output:
+• Exactly3paragraphs
+• Clearbenefits
+• Simplelanguage
+
+Answer:
+Our time-tracking SaaS tool helps startups understand where their time is spent. Team members can easily track tasks, projects, and work hours in just a few clicks, giving managers a clear view of daily activities.
+
+With real-time reports and simple dashboards, startups can identify bottlenecks, improve productivity, and make better business decisions. The tool helps teams stay organized and ensures important projects stay on schedule.
+
+Designed for growing businesses, the platform is easy to set up and use. By reducing manual tracking and improving visibility, it saves time, increases efficiency, and helps startups focus on building and scaling their business.
+
+
+Exercise 4: Meeting Summary
+Objective:Practiceconciseinstruction
+Task:Summarizecontent
+Instruction:
+Summarizeateammeetinginto5bulletpointshighlightingdecisionsandnextsteps.
+Expected Output:
+• 5bulletsonly
+• Action-orientedpoints
+
+Answer:
+• Approve the Q3 marketing campaign strategy and finalize the budget by Friday.
+• Assign content creation tasks to the marketing team and begin development next week.
+• Implement the new customer feedback process starting from the first of next month.
+• Schedule product testing sessions and submit results to the project manager by Wednesday.
+• Hold a follow-up meeting in two weeks to review progress and address any issues.
+
+
+Exercise 5: FAQ Creation
+Objective:Learnoutcome-focused prompting
+Task: Generate FAQs
+Instruction:
+Create4FAQsforamobilebankingappfocusedonsecurityandloginissues.
+Expected Output:
+• Exactly4FAQs
+• RelevanttosecurityClogin
+
+Answer:
+**FAQ 1: How do I reset my password if I forget it?**
+Tap the "Forgot Password" option on the login screen and follow the instructions to verify your identity and create a new password.
+
+**FAQ 2: Why is my account temporarily locked?**
+Your account may be locked after multiple unsuccessful login attempts. Wait for the specified period or contact customer support for assistance.
+
+**FAQ 3: How can I keep my mobile banking account secure?**
+Use a strong password, enable two-factor authentication, avoid sharing login credentials, and keep your app updated to the latest version.
+
+**FAQ 4: What should I do if I notice suspicious activity on my account?**
+Immediately change your password, review recent transactions, and contact the bank's support team to report the activity.
+
+
+Markdown Prompting – Practical Exercises
+Exercise 1:BlogOutline
+Objective:UnderstandhowMarkdown controls structure
+Task: Create a blog outline
+Instruction:
+UseMarkdowntogenerateablogoutlinetitled“BenefitsofCloudComputing”with
+sectionsforIntroduction,Benefits,UseCases,andConclusion.
+Expected Output:
+• Proper#and##headings
+• Clean section separation
+
+Answer:
+# Benefits of Cloud Computing
+
+## Introduction
+- Definition of cloud computing
+- Importance in modern business environments
+- Brief overview of key advantages
+
+## Benefits
+- Cost efficiency and reduced infrastructure costs
+- Scalability to meet changing business needs
+- Improved collaboration and remote accessibility
+- Enhanced security and data backup capabilities
+- Faster deployment of applications and services
+
+## Use Cases
+- Data storage and backup
+- Software development and testing
+- Remote workforce support
+- Disaster recovery and business continuity
+- Big data analytics and artificial intelligence
+
+## Conclusion
+- Recap of major benefits
+- Growing importance of cloud adoption
+- Future potential of cloud technologies
+
+
+Exercise 2: Product Feature List
+Objective:Improvescannability Task:
+List productfeatures Instruction:
+UseMarkdowntolistkey featuresofaprojectmanagementtoolusingbulletpointsand sub-
+headings.
+Expected Output:
+• Headings+bulletpoints
+• Easy-to-read layout
+
+Answer:
+# Project Management Tool Features
+
+## Task Management
+- Create and assign tasks
+- Set priorities and deadlines
+- Track task progress in real time
+
+## Team Collaboration
+- Share files and documents
+- Comment on tasks and projects
+- Receive team notifications and updates
+
+## Project Tracking
+- Monitor project milestones
+- View progress through dashboards
+- Generate project status reports
+
+## Time Management
+- Track time spent on tasks
+- Manage schedules and workloads
+- Improve productivity with time insights
+
+## Reporting and Analytics
+- Access performance reports
+- Analyze team productivity
+- Identify project bottlenecks
+
+
+Exercise 3: Training Agenda
+Objective: Guide long-form structured output
+Task: Create an agenda
+Instruction:
+Createaone-dayAItrainingagendausingMarkdownwithtimeslotsandtopics.
+Expected Output:
+• Time-wisesections
+• Clearheadings
+
+Answer:
+# One-Day AI Training Agenda
+
+## 09:00 AM – 09:30 AM | Welcome and Introduction
+- Overview of the training program
+- Objectives and expected outcomes
+
+## 09:30 AM – 10:30 AM | Introduction to Artificial Intelligence
+- What is AI?
+- Key concepts and applications
+- AI in everyday life
+
+## 10:30 AM – 10:45 AM | Break
+
+## 10:45 AM – 12:00 PM | Machine Learning Fundamentals
+- Types of machine learning
+- Training models and datasets
+- Real-world examples
+
+## 12:00 PM – 01:00 PM | Lunch Break
+
+## 01:00 PM – 02:30 PM | Generative AI and Large Language Models
+- Understanding Generative AI
+- Popular AI tools and platforms
+- Business use cases
+
+## 02:30 PM – 02:45 PM | Break
+
+## 02:45 PM – 04:00 PM | Hands-On AI Demonstration
+- Prompt engineering basics
+- Practical AI tool exercises
+- Best practices
+
+## 04:00 PM – 04:30 PM | AI Ethics and Responsible Use
+- Privacy and security considerations
+- Ethical challenges in AI
+
+## 04:30 PM – 05:00 PM | Q&A and Closing Session
+- Review key takeaways
+- Feedback and next steps
+
+
+Exercise 4: Case Study Format
+Objective:Breakcontentintological sections Task:
+Generateacasestudy template Instruction:
+UseMarkdowntocreatea casestudytemplatewithsections:Client,Problem,Solution, Result.
+Expected Output:
+• Fourclear sections
+• Consistentformatting
+
+Answer:
+# Case Study Template
+
+## Client
+- Client Name:
+- Industry:
+- Company Size:
+- Project Duration:
+
+## Problem
+- Challenges faced by the client:
+- Business impact of the problem:
+- Goals and objectives:
+
+## Solution
+- Proposed solution:
+- Implementation approach:
+- Tools and technologies used:
+
+## Result
+- Key outcomes:
+- Measurable improvements:
+- Client feedback or testimonial:
+
+
+Exercise 5: FAQ Page
+Objective:PracticenestedMarkdown
+Task: Create FAQ content
+Instruction:
+UseMarkdowntocreateanFAQpageforane-commercewebsitewithatleast5
+questions.
+Expected Output:
+• Questions as headings
+• Answersunder each
+
+Answer:
+# E-Commerce Website FAQ
+
+## 1. How can I place an order?
+To place an order, browse products, add items to your cart, and proceed to checkout. Follow the payment instructions to complete your purchase.
+
+## 2. What payment methods do you accept?
+We accept major credit cards, debit cards, net banking, UPI, and select digital wallets.
+
+## 3. How can I track my order?
+After your order is shipped, you will receive a tracking number via email or SMS. Use it to track your package status.
+
+## 4. What is your return policy?
+Products can be returned within the specified return period if they meet the return eligibility requirements listed on our website.
+
+## 5. How do I contact customer support?
+You can contact our customer support team through email, live chat, or the contact form available on our website.
+
+## 6. What should I do if I receive a damaged product?
+Please contact customer support immediately with photos of the damaged item, and we will assist you with a replacement or refund.
+
+
+Role Prompting – Practical Exercises
+Exercise 1: HR Policy Email
+Objective:Seehowroleimpactstone
+Task:Writeapolicy email Instruction:
+ActasanHRmanager.Writeanemailexplainingnewwork-from-homerules.
+Expected Output:
+• Professional HRtone
+• Clearpolicies
+
+Answer:
+Dear Team,
+
+As part of our ongoing efforts to support employee flexibility while maintaining productivity, we are introducing updated work-from-home guidelines effective immediately.
+
+Employees may work remotely up to three days per week with prior manager approval. During work hours, all team members are expected to remain available through approved communication channels and attend scheduled meetings. Employees must also ensure a secure and professional work environment when working remotely.
+
+Any exceptions to this policy should be discussed with your manager and the HR department. We encourage everyone to review these guidelines carefully and reach out with any questions.
+
+Thank you for your cooperation and commitment to maintaining a productive and collaborative workplace.
+
+Best regards,
+
+HR Manager
+Human Resources Department
+
+
+Exercise 2: Tech Support Reply
+Objective:Practiceempathythroughrole
+Task: Respond to a complaint
+Instruction:
+Act asa seniortechnical support engineer.Respondtoa customerfacingloginissues.
+Expected Output:
+• Calm,helpfultone
+• Step-by-stepguidance
+
+Answer:
+Dear Customer,
+
+Thank you for contacting us. I understand how frustrating it can be when you're unable to access your account, and I'm here to help.
+
+Please try the following steps:
+
+1. Verify that you are entering the correct username and password.
+2. Use the "Forgot Password" option to reset your password if needed.
+3. Clear your browser's cache and cookies, then try logging in again.
+4. Ensure your internet connection is stable and that you are using the latest version of your browser or app.
+5. If two-factor authentication is enabled, confirm that you are entering the correct verification code.
+
+If the issue continues, please reply with any error messages you see, and we will investigate further.
+
+We appreciate your patience and are committed to resolving this issue as quickly as possible.
+
+Kind regards,
+
+Senior Technical Support Engineer
+
+
+Exercise 3: Marketing Copy
+Objective:Domain-specificlanguage
+Task: Create ad copy
+Instruction:
+Actasadigitalmarketer.Writeadcopyforafitnessapp.
+Expected Output:
+• Persuasivelanguage
+• Marketing tone
+
+Answer:
+Transform your fitness journey with our all-in-one Fitness App! Whether you're looking to lose weight, build strength, or stay active, our personalized workout plans and progress tracking tools help you achieve your goals faster.
+
+Stay motivated with expert-guided workouts, daily challenges, and real-time performance insights. Exercise anytime, anywhere, and enjoy a fitness experience tailored to your lifestyle.
+
+Download the app today and take the first step toward a healthier, stronger, and more confident you. Your fitness goals are closer than ever!
+
+
+Exercise 4: Trainer Explanation
+Objective:Adjustexplanationdepth
+Task: Explain a concept Instruction:
+ActasanAItrainer.Explain“PromptEngineering”tofreshgraduates.
+Expected Output:
+• Simpleexplanations
+• Examplesincluded
+
+Answer:
+Prompt Engineering is the process of creating clear and effective instructions (called prompts) for an AI system to get the desired output. The quality of the prompt often determines the quality of the AI's response. By providing specific details, context, and goals, users can help AI generate more accurate and useful results.
+
+For example, instead of asking, "Write about marketing," you can ask, "Write a 100-word introduction to digital marketing for college students." The second prompt is more specific, so the AI can produce a better response.
+
+Another example is asking an AI, "Summarize this article in five bullet points." This clear instruction helps the AI understand exactly what is expected. Prompt Engineering is an important skill because it improves communication with AI tools and helps users get reliable results efficiently.
+
+
+Exercise 5: CEO Announcement
+Objective: Authority-driven communication
+Task: Writeannouncement
+Instruction:
+Act asa startupCEO.Announcecompany expansionplans.
+Expected Output:
+• Visionary tone
+• Leadershipvoice
+
+Answer:
+Dear Team,
+
+I am excited to announce the next chapter of our company's growth. Over the past few years, your dedication, innovation, and hard work have helped us build a strong foundation. Today, we are taking a significant step forward by expanding our operations into new markets and introducing additional products and services.
+
+This expansion reflects our vision of becoming a leading force in our industry while creating greater value for our customers and partners. We will continue investing in talent, technology, and innovation to drive sustainable growth and unlock new opportunities for everyone involved.
+
+As we move forward, I am confident that our shared commitment and entrepreneurial spirit will help us achieve even greater success. Thank you for being part of this journey. Together, we will shape the future and reach new milestones.
+
+
+Style Transfer Prompting – Practical Exercises
+Exercise 1: Formal → Casual
+Objective: Understand tone shift
+Task: Rewrite text
+Instruction:
+Rewritethisformal emailintoacasual,friendlytone:“PleasesubmitthereportbyEOD.”
+Expected Output:
+• Same message
+• Casual tone
+
+Answer:
+Hi, just a quick reminder to send over the report by the end of the day. Thanks!
+
+
+Exercise 2: Technical → Simple
+Objective:Simplifylanguage
+Task:Rewritecontent
+Instruction:
+Rewritethistechnical paragraph soanon-technicaluser can understandit.
+Expected Output:
+• Simplifiedlanguage
+• Notechnicaljargon
+
+Answer:
+Original Technical Text:
+"The system uses cloud-based infrastructure to synchronize data across multiple endpoints in real time."
+
+Simplified Version:
+"The system automatically keeps your information updated across all your devices, so you always see the latest data wherever you access it."
+
+
+Exercise 3: Neutral → Promotional
+Objective: Change intent through style
+Task: Rewrite description
+Instruction:
+Rewritethisneutralproductdescriptionintopromotionalmarketingcopy.
+Expected Output:
+• Exciting tone
+• Benefit-focused
+
+Answer:
+Original Neutral Description:
+"This fitness app provides workout plans and progress tracking features."
+
+Promotional Marketing Copy:
+"Take your fitness journey to the next level with our powerful fitness app! Access personalized workout plans, track your progress effortlessly, and stay motivated every day. Whether you're building strength, losing weight, or improving your overall health, our app gives you the tools you need to achieve results faster and reach your goals with confidence."
+
+
+Exercise 4: Corporate → Gen Z
+Objective:Matchaudiencestyle Task:
+Rewrite message Instruction:
+Rewritethiscorporateannouncementin aGen Z-friendlytone.
+Expected Output:
+• Informal language
+• Youthfultone
+
+Answer:
+Original Corporate Message:
+"We are pleased to announce the launch of our new employee wellness program starting next month."
+
+Gen Z-Friendly Version:
+"Big news! 🎉 We're launching a brand-new wellness program next month to help everyone stay healthy, balanced, and feeling their best. Get ready for fun activities, useful resources, and plenty of ways to level up your well-being. Stay tuned—we can't wait for you to check it out!"
+
+
+Exercise 5: Long → Crisp
+Objective: Improve clarity Task:
+Rewritecontent Instruction:
+Rewritethislongparagraphintoacrisp,3-sentenceversion.
+Expected Output:
+• Exactly3sentences
+• Clearmessage
+
+Answer:
+Original Long Paragraph:
+"Our project management platform helps teams organize tasks, track progress, collaborate effectively, and improve productivity. It includes dashboards, reporting tools, and real-time updates that allow managers and team members to stay informed. The platform is designed to simplify workflows and support better decision-making."
+
+Crisp 3-Sentence Version:
+Our project management platform helps teams organize tasks and track progress efficiently. Real-time updates and dashboards keep everyone informed. It simplifies workflows and improves productivity.
+
+
+Delimiters Prompting – Practical Exercises
+Exercise 1: Text Summary
+Objective:Avoidinputconfusion Task:
+Summarize content Instruction:
+Usedelimiterstoseparateinstructionsandinputtext.AskAItosummarizetheinputin5 bullet
+points.
+Expected Output:
+• Only summarizedinput
+• Correctdelimiterusage
+
+Answer:
+Instructions:
+Summarize the text provided between the triple quotes in exactly 5 bullet points.
+
+Input:
+"""
+Cloud computing allows businesses to access computing resources over the internet instead of maintaining physical infrastructure. It offers scalability, cost savings, flexibility, improved collaboration, and enhanced data security. Organizations use cloud services for storage, application hosting, disaster recovery, and data analytics. Cloud solutions help businesses innovate faster and respond quickly to changing market demands. As technology evolves, cloud adoption continues to grow across industries.
+"""
+
+Output:
+• Cloud computing provides computing resources through the internet.
+• It reduces infrastructure costs and improves scalability.
+• It offers flexibility, collaboration, and enhanced security.
+• Common uses include storage, hosting, disaster recovery, and analytics.
+• Cloud adoption is increasing as businesses seek faster innovation.
+
+
+Exercise 2:Product Description+ Tone
+Objective: Manage multi-input prompts
+Task: Generate content
+Instruction:
+Separateproductdetailsandtoneguidelinesusingdelimiters,then generateaproduct intro.
+Expected Output:
+• Correcttoneusage
+• Contentbasedonlyondelimitedinputs
+
+Answer:
+Instructions:
+Using only the information provided in the delimited sections below, write a short product introduction.
+
+<Product Details>
+Product: Smart Fitness Watch
+Features: Heart-rate monitoring, sleep tracking, step counter, 7-day battery life
+</Product Details>
+
+<Tone Guidelines>
+Tone: Professional and benefit-focused
+Length: 2–3 sentences
+</Tone Guidelines>
+
+Output:
+Introducing the Smart Fitness Watch, designed to help you stay on top of your health and fitness goals. With heart-rate monitoring, sleep tracking, and a built-in step counter, it provides valuable insights into your daily activity. Its 7-day battery life ensures reliable performance throughout the week.
+
+
+Exercise 3: QsA Generation
+Objective: Structure complex prompts
+Task: Generate QCA
+Instruction:
+Usedelimiterstoprovidea topicandaskAItogenerate5interviewquestions.
+Expected Output:
+• Questionsonlyfromtopic
+• Clear separation
+
+Answer:
+Instructions:
+Generate 5 interview questions using only the topic provided in the delimited section below.
+
+<Topic>
+Cybersecurity
+</Topic>
+
+Output:
+1. What are the most common cybersecurity threats organizations face today?
+2. How would you explain the concept of phishing to a non-technical user?
+3. What steps can organizations take to protect sensitive data from cyber attacks?
+4. How do firewalls contribute to network security?
+5. Why is employee awareness important in maintaining cybersecurity?
+
+
+Exercise 4: Multi-Output Task
+Objective: Control multiple outputs
+Task: Generate headline + summary
+Instruction:
+Usedelimiterstoaskforaheadlineanda50-wordsummary separately.
+Expected Output:
+• Twoclearlyseparatedoutputs
+
+Answer:
+Instructions:
+Using the content inside the delimiters, generate:
+1. A headline
+2. A 50-word summary
+
+<Article>
+Artificial Intelligence is transforming industries by automating tasks, improving decision-making, and enhancing customer experiences. Businesses are adopting AI to increase efficiency, reduce costs, and gain valuable insights from data.
+</Article>
+
+Output 1: Headline
+AI Transforming Businesses Through Automation and Innovation
+
+Output 2: 50-Word Summary
+Artificial Intelligence is helping organizations improve efficiency, automate routine tasks, and make better decisions using data-driven insights. Companies across industries are adopting AI to reduce operational costs, enhance customer experiences, and increase productivity. As AI technologies continue to advance, their impact on business growth and innovation is expected to expand.
+
+
+Exercise 5: Policy Analysis
+Objective: Production-ready prompting
+Task: Analyze document
+Instruction:
+Usedelimiterstoprovideapolicydocumentandrequest:Summary,KeyRules,Risks.
+Expected Output:
+• Three labeled sections
+• Noextracontent
+
+Answer:
+Instructions:
+Analyze the policy document provided within the delimiters and return only the following sections:
+1. Summary
+2. Key Rules
+3. Risks
+
+<Policy Document>
+Employees must use company-approved devices when accessing corporate systems. Passwords must be changed every 90 days and shared with no one. Any suspected security incident must be reported to the IT department within 24 hours.
+</Policy Document>
+
+Output:
+
+Summary:
+The policy outlines requirements for secure access to corporate systems, password management, and incident reporting.
+
+Key Rules:
+- Use only company-approved devices.
+- Change passwords every 90 days.
+- Do not share passwords.
+- Report security incidents within 24 hours.
+
+Risks:
+- Unauthorized access from unapproved devices.
+- Security breaches due to weak password practices.
+- Delayed incident reporting increasing potential damage.
